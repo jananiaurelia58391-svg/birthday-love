@@ -1,0 +1,240 @@
+<html lang="en">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Advance Happy Birthday My Love ❤️</title>
+<style>
+ *
+ { 
+box-sizing: border-box;
+ }
+body { 
+margin: 0;
+ min-height: 100vh;
+ font-family: "Segoe UI", sans-serif;
+ background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+ overflow-x: hidden; 
+text-align: center;
+ color: #5a1732;
+ }
+/* Main box */
+.container {
+width: 90%;
+max-width: 850px;
+margin: 50px auto;
+padding: 35px 20px;
+background: rgba(255,255,255,0.85);
+border-radius: 30px;
+box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+position: relative;
+z-index: 2; 
+}
+h1 {
+font-size: 42px;
+color: #e91e63;
+animation: heartbeat 1.5s infinite; 
+}
+h2 {
+color: #c2185b;
+ }
+.message {
+font-size: 20px;
+line-height: 1.8;
+margin: 25px auto;
+max-width: 700px;
+}
+/* Photo section */
+ .photos {
+display: flex;
+ justify-content: center; 
+flex-wrap: wrap;
+ gap: 18px; 
+margin: 25px 0;
+ }
+.photos img {
+ width: 220px;
+ height: 260px;
+ object-fit: cover;
+border-radius: 20px;
+ border: 5px solid white;
+ box-shadow: 0 5px 20px rgba(0,0,0,0.2); 
+transition: transform 0.3s;
+ }
+.photos img:hover {
+ transform: scale(1.06) rotate(2deg);
+ }
+ /* Button */
+ button { background: #e91e63;
+color: white;
+ border: none;
+ padding: 15px 30px;
+ border-radius: 30px;
+ font-size: 18px;
+ cursor: pointer; 
+box-shadow: 0 5px 15px rgba(233,30,99,0.4);
+ }
+button:hover { 
+background: #c2185b; 
+transform: scale(1.05);
+ }
+/* Surprise */ 
+#surprise {
+ display: none; 
+margin-top: 30px;
+ padding: 25px;
+ background: #fff0f5;
+ border-radius: 20px;
+ animation: fadeIn 1s;
+}
+ #surprise h2 {
+ font-size: 30px;
+ }
+ .final-message {
+ font-size: 21px; 
+line-height: 1.8;
+ }
+ /* Floating hearts */ 
+.heart {
+position: fixed;
+ bottom: -50px;
+ font-size: 25px;
+ animation: floatUp 6s linear infinite;
+ z-index: 1; 
+} 
+.heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+ .heart:nth-child(2) { left: 25%; animation-delay: 2s; }
+ .heart:nth-child(3) { left: 45%; animation-delay: 1s; }
+ .heart:nth-child(4) { left: 65%; animation-delay: 3s; }
+ .heart:nth-child(5) { left: 85%; animation-delay: 1.5s; }
+ /* Balloons */
+.balloon { 
+position: fixed;
+ bottom: -100px;
+ font-size: 55px;
+ animation: balloonUp 8s linear infinite;
+ z-index: 1;
+ } 
+.balloon:nth-of-type(1) { left: 5%; animation-delay: 1s; } 
+.balloon:nth-of-type(2) { left: 90%; animation-delay: 3s; }
+ /* Animations */
+@keyframes heartbeat {
+ 0%, 100% {
+ transform: scale(1);
+ }
+ 50% {
+ transform: scale(1.08);
+ } 
+} 
+@keyframes floatUp { 
+0% {
+ transform: translateY(0) rotate(0deg); opacity: 1;
+ }
+ 100% {
+ transform: translateY(-110vh) rotate(360deg);
+ opacity: 0;
+} 
+} 
+@keyframes balloonUp {
+ 0% {
+ transform: translateY(0);
+ } 
+100% { 
+transform: translateY(-120vh);
+ }
+ }
+ @keyframes fadeIn {
+ from {
+ opacity: 0;
+ transform: translateY(20px);
+} 
+to {
+ opacity: 1;
+ transform: translateY(0);
+ }
+ }
+ @media(max-width:600px) {
+ h1 { 
+font-size: 30px;
+ } 
+.message {
+ font-size: 17px;
+ }
+} 
+</style> 
+</head>
+ <body>
+ <!-- Floating hearts --> 
+<div class="heart">❤️</div> 
+<div class="heart">💕</div>
+ <div class="heart">💗</div>
+ <div class="heart">💖</div>
+ <div class="heart">💘</div>
+ <!-- Balloons --> 
+<div class="balloon">🎈</div>
+ <div class="balloon">🎈</div>
+<div class="container">
+ <h1>🎂 Advance Happy Birthday, My Love ❤️</h1>
+ <h2>To My Most Special Person 🥰</h2>
+ <div class="message"> 
+<p>
+ My love ❤️, your special day is coming soon, but I couldn't wait to wish you! </p>
+<p> 
+Advance Happy Birthday to the person who makes my world brighter, my heart happier, and my life more beautiful. 🥹💕
+ </p>
+ <p>
+ I hope your birthday brings you endless happiness, beautiful memories, and everything your heart wishes for.
+ </p> 
+<p>
+No matter how many birthdays come and go, I always want to be beside you and celebrate every beautiful moment with you. ❤️
+ </p>
+ </div> 
+<h2>📸 Our Beautiful Memories ❤️</h2> 
+<div class="photos">
+<!-- Replace these with your photos -->
+ <img src="photo1.jpg" alt="Our Memory">
+ <img src="photo2.jpg" alt="Our Memory">
+ <img src="photo3.jpg" alt="Our Memory"> 
+</div>
+ <p>
+ Every picture has a memory, and every memory with you is precious to me. 🥰 </p>
+ <br>
+ <button onclick="showSurprise()">
+💌 Open Your Surprise 💌
+ </button>
+ <div id="surprise"> 
+<h2>💖 One More Thing... 💖</h2>
+ <p class="final-message">
+ You are not just someone I love... You are someone I want to keep in my life for a very, very long time. ❤️
+ <br><br>
+Thank you for being you. Thank you for every smile, every memory, every little moment and every bit of happiness you have given me. 🥹💕 <br><br> I love you more than words can explain. ❤️ 
+<br><br>
+ 🎂 Advance Happy Birthday, My Love! 🎂 
+<br>
+May your smile always stay this beautiful. 🥰
+ </p>
+ <h2>❤️ I Love You Forever ❤️</h2> 
+</div>
+ </div> 
+<script>
+function showSurprise() {
+ document.getElementById("surprise").style.display = "block";
+ // Create extra hearts 
+for(let i = 0; i < 20; i++) {
+ let heart = document.createElement("div"); 
+heart.innerHTML = "❤️";
+
+heart.style.position = "fixed";
+ heart.style.left = Math.random() * 100 + "%";
+ heart.style.bottom = "0";
+ heart.style.fontSize = (20 + Math.random() * 30) + "px";
+ heart.style.zIndex = "999";
+ heart.style.animation = "floatUp 4s linear forwards"; 
+document.body.appendChild(heart);
+ setTimeout(() => {
+ heart.remove();
+ }, 4000);
+ } 
+}
+</script>
+ </body>
+ </html>
